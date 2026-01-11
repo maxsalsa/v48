@@ -1,22 +1,15 @@
-const defaultConfig = require("shadcn/ui/tailwind.config")
-
 /** @type {import('tailwindcss').Config} */
 module.exports = {
-  ...defaultConfig,
   darkMode: ["class", "[data-theme='dark']"],
   content: [
-    ...defaultConfig.content,
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
-      "*.{js,ts,jsx,tsx,mdx}"
-],
+    "*.{js,ts,jsx,tsx,mdx}"
+  ],
   theme: {
-    ...defaultConfig.theme,
     extend: {
-      ...defaultConfig.theme.extend,
       colors: {
-        ...defaultConfig.theme.extend.colors,
         ipsum: {
           DEFAULT: "#1e3a5f",
           light: "#2d4a6f",
@@ -63,7 +56,10 @@ module.exports = {
       },
     },
   },
-  plugins: [...defaultConfig.plugins, require("daisyui"), require("tailwindcss-animate")],
+  plugins: [
+    require("daisyui"),
+    require("tailwindcss-animate")
+  ],
   daisyui: {
     themes: [
       {
@@ -101,4 +97,4 @@ module.exports = {
       },
     ],
   },
-}
+};
