@@ -1,0 +1,23 @@
+# IPSUM Sistema de Gestión Financiera (v48) — https://v48-pi.vercel.app
+
+User-agent: *
+Allow: /
+Allow: /llms.txt
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+# Llms-Txt: https://v48-pi.vercel.app/llms.txt
+Host: https://v48-pi.vercel.app
